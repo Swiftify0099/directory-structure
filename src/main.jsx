@@ -18,10 +18,10 @@ createRoot(document.getElementById('root')).render(
     <Navbar />
    <Header /> 
     {/* <App />
-    {/* <Signup /> */ }
      {/* <Contact />  */}
     {/* <Uploader /> */}
-    <Login /> 
+    {/* <Login />  */}
+     <Signup /> 
     <Footer />
   </Provider>
 

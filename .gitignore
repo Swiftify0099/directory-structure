@@ -1,4 +1,4 @@
-# Logs
+git reset --hard origin/main# Logs
 logs
 *.log
 npm-debug.log*
