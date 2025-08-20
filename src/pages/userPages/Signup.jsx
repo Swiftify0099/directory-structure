@@ -22,6 +22,7 @@ const Signup = () => {
     const fetchDesignations = async () => {
       try {
           const { data } = await axios.get("http://localhost:3000/api/designations");
+        // Assuming the API returns an array of designations
         setDesignations(data);
       } catch (error) {
         console.error("Error fetching designations:", error);
@@ -48,7 +49,7 @@ const Signup = () => {
       Object.entries(formData).forEach(([key, value]) => {
         data.append(key, value);
       });
-
+console.log(formData);
       const res = await axios.post("http://localhost:3000/api/signup", data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
