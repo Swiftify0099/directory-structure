@@ -15,13 +15,13 @@ import Header from './pages/userPages/Header.jsx'
 createRoot(document.getElementById('root')).render(
   <Provider store={ store } >
     <ToastContainer />
-    <Navbar />
-   <Header /> 
+    {/* <Navbar /> */}
+   {/* <Header />  */}
     {/* <App />
-    {/* <Signup /> */ }
      {/* <Contact />  */}
     {/* <Uploader /> */}
-    <Login /> 
+     <Signup /> 
+    {/* <Login />  */}
     <Footer />
   </Provider>
 

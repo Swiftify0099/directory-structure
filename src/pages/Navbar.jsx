@@ -100,7 +100,7 @@ const Navbar = () => {
                     className={ `md:hidden border-t shadow-md transition-colors duration-300 ${ theme === "light" ? "bg-white" : "bg-gray-900"
                         }` }
                 >
-                    <Profile />
+                    {/* <Profile /> */}
                     <div className="flex flex-col space-y-4 p-4">
                         { [ "Home", "About", "Services", "Contact" ].map((item) => (
                             <a
